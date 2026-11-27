@@ -1,0 +1,1 @@
+{"description":"付费资源知识库网站：目录展示 + 年卡卡密解锁 + 商家后台（Node.js 零依赖）","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"knowledge-base-site","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
